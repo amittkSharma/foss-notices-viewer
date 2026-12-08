@@ -6,11 +6,11 @@
   "author": "Amitt K Sharma",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/amittkSharma/foss-notices-veiwer"
+    "url": "git+https://github.com/amittkSharma/foss-notices-viewer"
   },
-  "homepage": "https://github.com/amittkSharma/foss-notices-veiwer",
+  "homepage": "https://github.com/amittkSharma/foss-notices-viewer",
   "bugs": {
-    "url": "https://github.com/amittkSharma/foss-notices-veiwer/issues"
+    "url": "https://github.com/amittkSharma/foss-notices-viewer/issues"
   },
   "type": "module",
   "sideEffects": ["*.css"],
