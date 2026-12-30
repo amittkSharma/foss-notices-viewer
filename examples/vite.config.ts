@@ -14,19 +14,19 @@ export default defineConfig({
   resolve: {
     alias: [
       {
-        find: /^@amittksharma\/foss-notices-viewer\/styles\.css$/,
+        find: /^foss-notices-viewer\/styles\.css$/,
         replacement: path.resolve(dirname, "../src/react/styles.css"),
       },
       {
-        find: /^@amittksharma\/foss-notices-viewer\/react$/,
+        find: /^foss-notices-viewer\/react$/,
         replacement: path.resolve(dirname, "../src/react/index.ts"),
       },
       {
-        find: /^@amittksharma\/foss-notices-viewer\/validation$/,
+        find: /^foss-notices-viewer\/validation$/,
         replacement: path.resolve(dirname, "../src/validation/index.ts"),
       },
       {
-        find: /^@amittksharma\/foss-notices-viewer$/,
+        find: /^foss-notices-viewer$/,
         replacement: path.resolve(dirname, "../src/core/index.ts"),
       },
     ],
